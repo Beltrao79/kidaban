@@ -1,0 +1,13 @@
+[project]
+name = "agent-text"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "deep-translator>=1.11.4",
+    "google-adk>=1.19.0",
+    "psycopg>=3.2.13",
+    "requests>=2.32.5",
+    "psycopg-binary>=3.2.12",
+]
